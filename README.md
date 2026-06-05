@@ -45,26 +45,26 @@ sequenceDiagram
 
 # Services
 
-| Service | Purpose | Port |
-|----------|----------|----------|
-| Nginx | Demo Web Server | 8081 |
-| Node Exporter | Exposes System Metrics | 9100 |
-| Prometheus | Collects and Stores Metrics | 9090 |
-| Grafana | Visualizes Metrics | 3000 |
+| Service       | Purpose                     | Port |
+| ------------- | --------------------------- | ---- |
+| Nginx         | Demo Web Server             | 8081 |
+| Node Exporter | Exposes System Metrics      | 9100 |
+| Prometheus    | Collects and Stores Metrics | 9090 |
+| Grafana       | Visualizes Metrics          | 3000 |
 
 ---
 
 # Features
 
-- Docker Compose
-- Custom Docker Network
-- Docker Volumes
-- Prometheus Monitoring
-- Grafana Dashboards
-- Node Exporter Metrics
-- Service Discovery
-- Infrastructure Observability
-- Metrics Visualization
+* Docker Compose
+* Custom Docker Network
+* Docker Volumes
+* Prometheus Monitoring
+* Grafana Dashboards
+* Node Exporter Metrics
+* Service Discovery
+* Infrastructure Observability
+* Metrics Visualization
 
 ---
 
@@ -89,10 +89,10 @@ Monitoring-Stack-with-Docker-Compose/
 
 The image below demonstrates:
 
-- Grafana Dashboard
-- Prometheus Query Results
-- Running Docker Containers
-- Prometheus Targets Status
+* Grafana Dashboard
+* Prometheus Query Results
+* Running Docker Containers
+* Prometheus Targets Status
 
 ![Project Overview](screenshots/project-overview.png)
 
@@ -103,7 +103,7 @@ The image below demonstrates:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Monitoring-Stack-with-Docker-Compose.git
+git clone https://github.com/silver-code-lab/Monitoring-Stack-with-Docker-Compose.git
 cd Monitoring-Stack-with-Docker-Compose
 ```
 
@@ -121,11 +121,11 @@ Prometheus: http://localhost:9090
 Nginx:      http://localhost:8081
 ```
 
-Default Grafana credentials:
+Grafana credentials:
 
 ```text
 Username: admin
-Password: admin
+Password: Set during initial Grafana setup
 ```
 
 ---
@@ -154,12 +154,12 @@ rate(node_cpu_seconds_total[5m])
 
 # Technologies Used
 
-- Docker
-- Docker Compose
-- Prometheus
-- Grafana
-- Node Exporter
-- Nginx
+* Docker
+* Docker Compose
+* Prometheus
+* Grafana
+* Node Exporter
+* Nginx
 
 ---
 
@@ -167,12 +167,25 @@ rate(node_cpu_seconds_total[5m])
 
 This project helped me gain hands-on experience with:
 
-- Infrastructure Monitoring
-- Metrics Collection
-- Time-Series Data
-- Prometheus Configuration
-- Grafana Dashboards
-- Docker Networking
-- Docker Volumes
-- Service Discovery
-- Observability Fundamentals
+* Infrastructure Monitoring
+* Metrics Collection
+* Time-Series Data
+* Prometheus Configuration
+* Grafana Dashboards
+* Docker Networking
+* Docker Volumes
+* Service Discovery
+* Observability Fundamentals
+
+---
+
+# Future Improvements
+
+* Add Alertmanager integration
+* Configure email alerts
+* Monitor additional services
+* Add custom Grafana dashboards
+* Deploy the stack on Kubernetes
+
+```
+```
